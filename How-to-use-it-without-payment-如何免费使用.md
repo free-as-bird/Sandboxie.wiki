@@ -1,5 +1,5 @@
 ## EN
-1.[Open](https://github.com/free-as-bird/Sandboxie/releases/latest/download/Sandboxie_x64) to download the latest modified version of the software.<br>
+1.[Open](https://github.com/free-as-bird/Sandboxie/releases/latest/download/Sandboxie_x64.zip) to download the latest modified version of the software.<br>
 2.[Open](https://github.com/sandboxie-plus/Sandboxie/releases/latest) to download the latest original version of the software, complete the installation, and exit the software.<br>
 3.In the command prompt (Administrator), run the following commands one by one:
 
@@ -23,7 +23,7 @@ Fields with * are required, but can be filled freely.<br>
 
 
 ## CN
-1、[打开](https://github.com/free-as-bird/Sandboxie/releases/latest/download/Sandboxie_x64)下载最新构建好的修改版软件。<br>
+1、[打开](https://github.com/free-as-bird/Sandboxie/releases/latest/download/Sandboxie_x64.zip)下载最新构建好的修改版软件。<br>
 2、[打开](https://github.com/sandboxie-plus/Sandboxie/releases/latest)下载最新的原版软件，完成安装，并退出软件。<br>
 3、在命令提示符（管理员）中依次运行以下指令
 
